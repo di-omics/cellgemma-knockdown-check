@@ -1,0 +1,9 @@
+tahoe: my Source vs shipped prompt_sentence: same order at 1000/1000, same genes 1000
+k562: my Source vs shipped prompt_sentence: same order at 1000/1000, same genes 1000
+stop ids {1, 106} ['<eos>', '<turn|>']
+    500 tok, 77s
+
+== MYC_kd: in 4484 out 830 tok, ended=True, prefill 14.3s total 144.4s, 6.4 tok/s, peak 9.1 GB
+valid signed genes 414/415  up 207 down 207
++GYPB -PSMG1 +TXNIP -VIM +BLVRB -FTL +CTSL -C1QBP +NENF -TFDP1 +TRAPPC6A -EIF3B +GYPC -HSP90AA1 +BTG1 -NOLC1 +PRDX5 -NDUFAF2 +SLC25A37 -TIMM10 +SMIM1 -DCTPP1 +LTBP1 -HSPD1 +PSAP -RPL12 +MARK3 -PEBP1 +CPXM1 -GAL +SH3BGRL3 -NOP16 +PPP1R15A -TRIAP1 +TNRC6B -YRDC 
+MYC predicted change -0.169 | control 0.982

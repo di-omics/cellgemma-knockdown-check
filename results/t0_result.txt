@@ -1,0 +1,1 @@
+MYC_kd: top-1 agreement 92.0%  median KL 0.0007  95th pct KL 0.0062  (n=200 tokens)

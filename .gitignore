@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+model-original/
+model-8bit/
+data/
+*.npz
+.DS_Store
