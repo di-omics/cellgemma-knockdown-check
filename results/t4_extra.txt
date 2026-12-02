@@ -1,0 +1,45 @@
+Extra checks on T4, written after T4 was scored. Exploratory: not part of the PLAN.md pass rule.
+20 genes. Average correlation with the real change. Differences: mean [95% bootstrap interval].
+
+1. Right gene minus wrong gene, next to predictions that do not know the gene
+  all 20  : CellGemma +0.027 [-0.031, +0.097] | shipped shift alone -0.001 [-0.079, +0.086] | knockdown mean alone +0.000 [-0.078, +0.085]
+            specific part only: CellGemma +0.034 [-0.009, +0.086] | mean of the other 19 answers' changes -0.004 [-0.039, +0.036]
+  9 strong: CellGemma +0.129 [+0.027, +0.246] | shipped shift alone +0.133 [+0.021, +0.264] | knockdown mean alone +0.139 [+0.035, +0.258]
+            specific part only: CellGemma +0.105 [+0.026, +0.194] | mean of the other 19 answers' changes +0.060 [+0.005, +0.117]
+  label-shuffle p, all 20: CellGemma 0.0093 | shipped shift alone 0.8319
+  label-shuffle p, CellGemma without MED19 and MAX (18 genes): 0.1351
+
+2. Size and direction of CellGemma's changes
+  spread of its changes / spread of the shipped shift: median 3.21 (range 0.34 to 4.15)
+    stopped on its own: median 1.15 | hit the token limit: median 4.01
+  its first 50 listed genes point the same way as the shipped shift: 86.7% on average
+
+3. Only the first K entries of each answer, up and down together (reconstruct on the shortened text), CellGemma minus shipped shift
+  K=  50: CellGemma 0.145 vs shift 0.152, difference -0.007 [-0.014, -0.001]
+  K= 100: CellGemma 0.148 vs shift 0.152, difference -0.004 [-0.010, +0.002]
+  K= 200: CellGemma 0.148 vs shift 0.152, difference -0.004 [-0.011, +0.003]
+  K= 400: CellGemma 0.142 vs shift 0.152, difference -0.010 [-0.025, +0.004]
+  K= all: CellGemma 0.110 vs shift 0.152, difference -0.042 [-0.074, -0.011]
+
+4. Stopped on its own vs hit the 8,192-token limit
+  stopped on its own n=10: entries 231 to 1697 | CellGemma 0.177, shift 0.217, difference -0.040 [-0.080, -0.004]
+  hit the limit      n=10: entries 4095 to 4096 | CellGemma 0.043, shift 0.086, difference -0.043 [-0.093, +0.006]
+  repeated entries (same sign and gene listed earlier): stopped 0.0% to 7.0% of all entries
+    hit the limit: 21.7% to 29.2% of all entries, 42.5% to 57.0% of entries after the first 3,000
+
+5. Share of listed genes that decode in the listed direction, by position in their up or down list (quarters)
+  stopped on its own: quarter 1 98.2% | quarter 2 81.4% | quarter 3 23.7% | quarter 4 0.0%
+  hit the limit     : quarter 1 100.0% | quarter 2 88.8% | quarter 3 45.4% | quarter 4 0.0%
+
+6. The knocked-down gene: where CellGemma lists it, and its decoded change
+  real data: fraction of target expression left, median over genes 0.20 (range 0.05 to 0.60)
+  ARPC2    down ranks [7] (also listed up) | decoded change -0.918, shift alone +0.055, real -0.613
+  ARID3A   down ranks [2] | decoded change -0.269, shift alone +0.051, real -0.640
+  CYFIP1   not in the model's K562 gene list
+  UQCRB    down ranks [1] | decoded change -0.728, shift alone +0.033, real -1.500
+  SET      down ranks [440] | decoded change -0.062, shift alone -0.090, real -0.678
+  CYCS     down ranks [1, 588, 1904] | decoded change +0.399, shift alone -0.128, real -1.881
+  ELAC2    down ranks [716, 1252] | decoded change +0.000, shift alone +0.000, real -0.393
+  MAX      down ranks [256] | decoded change +0.035, shift alone +0.020, real -0.289
+  listed as down in 7/20 answers (4 within the first 10 down entries); decoded below the shift alone in 3 of those 7
+  answers that do not list the target at all: 12; the decoded value equals the shift alone in 12 of them

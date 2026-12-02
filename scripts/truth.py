@@ -20,6 +20,9 @@ def build(ctx):
     for j,g in enumerate(names):
         if g in ctx.ix and g not in seen: seen.add(g); keep.append(j)
     keep=np.array(keep); G=names[keep]; X=X[:,keep]
+    # Library size is taken over the shared genes only (subset first, then normalize). Normalizing the full profile
+    # first instead moves the T4 means by up to about 0.005 and changes no verdict. The 12 non-core non-targeting
+    # rows have no filtered cell count, so they get weight 0 in the pooled control.
     tot=X.sum(1,keepdims=True); L=np.log1p(X/tot*12142.0)
     w=n[nt]; w=np.where(np.isfinite(w),w,0); ctrl=np.log1p((X[nt]*w[:,None]).sum(0)/((X[nt].sum(1)*w).sum())*12142.0)
     return G,L-ctrl,tg,nt,n,mw,kd,ctrl

@@ -1,0 +1,61 @@
+20 genes scored, 7631 shared genes. Average correlation with the real change. Differences: mean [95% bootstrap interval].
+VCC lists: 12 Test (the report says these were kept out of training), 8 Validation (the report does not say)
+stopped on its own 10/20 | valid signed genes 0.994 | median genes listed 2866 | target listed as down 7/20, as up 1/20
+
+== all genes | all (n=20)
+  CellGemma 0.110 | shipped shift 0.152 | mean of other knockdowns 0.170 | wrong-gene match 0.083
+  vs shipped shift            -0.042 [-0.074, -0.011]
+  vs mean of other knockdowns -0.060 [-0.094, -0.026]
+  right gene vs wrong gene    +0.027 [-0.031, +0.097]   (label-shuffle p=0.0093)
+  extra, specific part only: right 0.022, wrong -0.012, difference +0.034 [-0.009, +0.086]
+
+== all genes | strong (n=9)
+  CellGemma 0.208 | shipped shift 0.280 | mean of other knockdowns 0.303 | wrong-gene match 0.078
+  vs shipped shift            -0.072 [-0.120, -0.023]
+  vs mean of other knockdowns -0.095 [-0.148, -0.040]
+  right gene vs wrong gene    +0.129 [+0.027, +0.246]
+  extra, specific part only: right 0.089, wrong -0.015, difference +0.105 [+0.026, +0.194]
+
+== all genes | VCC test list (n=12)
+  CellGemma 0.094 | shipped shift 0.151 | mean of other knockdowns 0.166 | wrong-gene match 0.081
+  vs shipped shift            -0.056 [-0.096, -0.018]
+  vs mean of other knockdowns -0.072 [-0.114, -0.032]
+  right gene vs wrong gene    +0.013 [-0.051, +0.102]
+  extra, specific part only: right 0.011, wrong -0.013, difference +0.024 [-0.022, +0.091]
+
+== all genes | VCC validation list (n=8)
+  CellGemma 0.134 | shipped shift 0.154 | mean of other knockdowns 0.176 | wrong-gene match 0.087
+  vs shipped shift            -0.020 [-0.071, +0.028]
+  vs mean of other knockdowns -0.043 [-0.101, +0.015]
+  right gene vs wrong gene    +0.047 [-0.042, +0.165]
+  extra, specific part only: right 0.037, wrong -0.011, difference +0.048 [-0.016, +0.133]
+
+== target genes removed | all (n=20)
+  CellGemma 0.110 | shipped shift 0.152 | mean of other knockdowns 0.171 | wrong-gene match 0.083
+  vs shipped shift            -0.043 [-0.076, -0.010]
+  vs mean of other knockdowns -0.061 [-0.098, -0.026]
+  right gene vs wrong gene    +0.026 [-0.032, +0.097]   (label-shuffle p=0.0111)
+  extra, specific part only: right 0.020, wrong -0.013, difference +0.033 [-0.011, +0.086]
+
+== target genes removed | strong (n=9)
+  CellGemma 0.210 | shipped shift 0.282 | mean of other knockdowns 0.307 | wrong-gene match 0.079
+  vs shipped shift            -0.073 [-0.124, -0.022]
+  vs mean of other knockdowns -0.097 [-0.153, -0.040]
+  right gene vs wrong gene    +0.131 [+0.028, +0.247]
+  extra, specific part only: right 0.089, wrong -0.016, difference +0.105 [+0.024, +0.196]
+
+== target genes removed | VCC test list (n=12)
+  CellGemma 0.096 | shipped shift 0.149 | mean of other knockdowns 0.165 | wrong-gene match 0.081
+  vs shipped shift            -0.053 [-0.093, -0.015]
+  vs mean of other knockdowns -0.069 [-0.112, -0.029]
+  right gene vs wrong gene    +0.015 [-0.052, +0.105]
+  extra, specific part only: right 0.012, wrong -0.013, difference +0.025 [-0.022, +0.092]
+
+== target genes removed | VCC validation list (n=8)
+  CellGemma 0.130 | shipped shift 0.157 | mean of other knockdowns 0.180 | wrong-gene match 0.086
+  vs shipped shift            -0.027 [-0.087, +0.028]
+  vs mean of other knockdowns -0.050 [-0.118, +0.013]
+  right gene vs wrong gene    +0.044 [-0.046, +0.162]
+  extra, specific part only: right 0.031, wrong -0.012, difference +0.044 [-0.024, +0.132]
+
+PLAN.md pass rule (all 3 lower bounds above 0): NOT SHOWN  beats shift False, beats knockdown mean False, right beats wrong False

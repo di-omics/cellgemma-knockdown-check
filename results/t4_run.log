@@ -1,0 +1,206 @@
+    500 tok, 101s
+    1000 tok, 218s
+    1500 tok, 342s
+    2000 tok, 482s
+    2500 tok, 694s
+    3000 tok, 896s
+    3500 tok, 1036s
+    4000 tok, 1197s
+    4500 tok, 1326s
+    5000 tok, 1409s
+    5500 tok, 1491s
+    6000 tok, 1574s
+    6500 tok, 1658s
+    7000 tok, 1759s
+    7500 tok, 1861s
+    8000 tok, 1982s
+0 ARPC2 held 8192 tok 2024.2 s ended False
+    500 tok, 83s
+    1000 tok, 284s
+    1500 tok, 513s
+    2000 tok, 615s
+1 PHF12 held 2396 tok 688.8 s ended True
+    500 tok, 123s
+    1000 tok, 212s
+    1500 tok, 273s
+    2000 tok, 327s
+    2500 tok, 380s
+    3000 tok, 437s
+    3500 tok, 492s
+    4000 tok, 546s
+    4500 tok, 663s
+    5000 tok, 734s
+    5500 tok, 794s
+    6000 tok, 859s
+    6500 tok, 926s
+    7000 tok, 1005s
+    7500 tok, 1068s
+    8000 tok, 1186s
+2 SETDB1 held 8192 tok 1228.5 s ended False
+    500 tok, 154s
+3 ARID3A held 774 tok 225.0 s ended True
+    500 tok, 103s
+    1000 tok, 185s
+    1500 tok, 251s
+    2000 tok, 320s
+    2500 tok, 391s
+    3000 tok, 456s
+    3500 tok, 517s
+    4000 tok, 590s
+    4500 tok, 657s
+    5000 tok, 724s
+    5500 tok, 790s
+    6000 tok, 856s
+    6500 tok, 922s
+    7000 tok, 986s
+    7500 tok, 1053s
+    8000 tok, 1120s
+4 NCKAP1 held 8192 tok 1169.8 s ended False
+    500 tok, 96s
+    1000 tok, 182s
+    1500 tok, 250s
+    2000 tok, 327s
+    2500 tok, 400s
+    3000 tok, 465s
+    3500 tok, 527s
+    4000 tok, 591s
+    4500 tok, 653s
+    5000 tok, 714s
+    5500 tok, 777s
+    6000 tok, 841s
+    6500 tok, 908s
+    7000 tok, 973s
+    7500 tok, 1066s
+    8000 tok, 1137s
+5 SMARCE1 held 8192 tok 1179.6 s ended False
+    500 tok, 61s
+    1000 tok, 122s
+    1500 tok, 182s
+    2000 tok, 245s
+    2500 tok, 306s
+    3000 tok, 375s
+    3500 tok, 436s
+    4000 tok, 497s
+    4500 tok, 560s
+    5000 tok, 620s
+    5500 tok, 676s
+    6000 tok, 732s
+    6500 tok, 788s
+    7000 tok, 845s
+    7500 tok, 902s
+    8000 tok, 959s
+6 HMGCS1 held 8192 tok 991.0 s ended False
+7 HDAC3 held 462 tok 57.7 s ended True
+    500 tok, 53s
+8 CYFIP1 held 766 tok 90.0 s ended True
+9 WAC held 462 tok 58.0 s ended True
+    500 tok, 53s
+    1000 tok, 106s
+    1500 tok, 158s
+    2000 tok, 211s
+    2500 tok, 263s
+    3000 tok, 313s
+10 UQCRB held 3394 tok 362.5 s ended True
+    500 tok, 48s
+    1000 tok, 96s
+    1500 tok, 145s
+    2000 tok, 192s
+11 SET held 2134 tok 212.3 s ended True
+    500 tok, 48s
+    1000 tok, 96s
+    1500 tok, 144s
+    2000 tok, 194s
+    2500 tok, 243s
+    3000 tok, 293s
+12 MED19 held 3212 tok 322.4 s ended True
+    500 tok, 47s
+    1000 tok, 95s
+    1500 tok, 142s
+    2000 tok, 189s
+    2500 tok, 236s
+    3000 tok, 284s
+    3500 tok, 331s
+    4000 tok, 379s
+    4500 tok, 427s
+    5000 tok, 475s
+    5500 tok, 524s
+    6000 tok, 572s
+    6500 tok, 621s
+    7000 tok, 670s
+    7500 tok, 720s
+    8000 tok, 769s
+13 CTBP2 held 8192 tok 795.0 s ended False
+    500 tok, 46s
+    1000 tok, 93s
+    1500 tok, 140s
+    2000 tok, 187s
+    2500 tok, 233s
+    3000 tok, 280s
+    3500 tok, 327s
+    4000 tok, 377s
+    4500 tok, 427s
+    5000 tok, 477s
+    5500 tok, 528s
+    6000 tok, 582s
+    6500 tok, 638s
+    7000 tok, 691s
+    7500 tok, 743s
+    8000 tok, 795s
+14 CYCS held 8192 tok 823.0 s ended False
+    500 tok, 51s
+    1000 tok, 104s
+    1500 tok, 156s
+    2000 tok, 209s
+    2500 tok, 260s
+    3000 tok, 314s
+    3500 tok, 369s
+    4000 tok, 424s
+    4500 tok, 479s
+    5000 tok, 535s
+    5500 tok, 591s
+    6000 tok, 647s
+    6500 tok, 703s
+    7000 tok, 759s
+    7500 tok, 814s
+    8000 tok, 870s
+15 ELAC2 held 8192 tok 900.0 s ended False
+    500 tok, 50s
+    1000 tok, 102s
+    1500 tok, 152s
+16 MAX held 1554 tok 165.7 s ended True
+    500 tok, 52s
+    1000 tok, 104s
+    1500 tok, 158s
+    2000 tok, 209s
+    2500 tok, 263s
+    3000 tok, 316s
+    3500 tok, 370s
+    4000 tok, 423s
+    4500 tok, 473s
+    5000 tok, 524s
+    5500 tok, 574s
+    6000 tok, 626s
+    6500 tok, 678s
+    7000 tok, 732s
+    7500 tok, 783s
+    8000 tok, 833s
+17 HSP90B1 held 8192 tok 859.5 s ended False
+    500 tok, 51s
+18 EIF3H held 908 tok 101.7 s ended True
+    500 tok, 49s
+    1000 tok, 96s
+    1500 tok, 145s
+    2000 tok, 197s
+    2500 tok, 246s
+    3000 tok, 293s
+    3500 tok, 341s
+    4000 tok, 395s
+    4500 tok, 446s
+    5000 tok, 499s
+    5500 tok, 551s
+    6000 tok, 602s
+    6500 tok, 652s
+    7000 tok, 704s
+    7500 tok, 757s
+    8000 tok, 808s
+19 USF2 held 8192 tok 835.0 s ended False

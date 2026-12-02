@@ -56,3 +56,15 @@ into Train, Val and Test subsets, but it does not say the validation targets wer
 - Of the 20 tested genes, 12 are on the Test list and 8 are on the Validation list.
 - The pass rule is unchanged and still uses all 20 genes. The scorer now also reports the Test-list and
   Validation-list genes on their own. With 12 and 8 genes, a gap between them is a hint, not proof.
+
+## Notes added after T4 was scored, 1 Dec 2026
+- Result: the pass rule was NOT SHOWN (results/t4_summary.txt).
+- scripts/truth.py normalizes each profile over the 7,631 shared genes (subset first, then normalize).
+  Normalizing the full profile first moves the 20-gene means by about 0.003, the strong-effect and
+  Validation-list means by up to about 0.005 and every difference by at most 0.002, and changes no verdict.
+- The label-shuffle p-value in t4_summary.txt comes from the scorer, not from this plan. It rests mostly on
+  MED19 and MAX: without them, p = 0.135.
+- In the strong-effect rows of t4_summary.txt, the wrong-gene average still uses all 19 other genes, most of
+  them weak. Predictions that ignore which gene was knocked down also clear 0 there, in both the right-gene
+  line and the "specific part only" line, so neither is evidence that CellGemma uses the gene.
+- results/t4_extra.txt (from scripts/t4_extra.py) holds checks written after scoring. They are exploratory.
