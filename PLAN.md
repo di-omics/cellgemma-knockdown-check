@@ -21,6 +21,7 @@ Compare each difference with the sample-to-sample noise from T2. A difference in
 ## T4 Accuracy on knockdowns it never saw (the main test)
 Truth: Replogle K562 essential raw bulk, change vs pooled non-targeting controls.
 Held out: 46 genes in the VCC validation + test lists (report: quarantined from all Nadig/Replogle training).
+(Corrected below: the report says this only for the test-list genes.)
 Probably seen: 35 genes from the VCC training list.
 Metric: Pearson of predicted vs true change over all shared genes, also without the target gene itself.
 Baselines: (a) shipped global mean shift, (b) mean of all non-held-out K562 knockdowns in the same data.
@@ -45,3 +46,13 @@ Cut to a proof of concept, because generation runs at about 6 to 8 tokens per se
 ## Note added after T0 ran, before any T4 result was scored
 macOS has no fast bf16 CPU kernels, so in T0 the original-weights run does its matrix multiplies and attention
 in float32 and rounds each result back to bf16. The weights are the original bf16 files, unchanged.
+
+## Correction, 1 Dec 2026, made before any T4 output was scored or read
+The T4 section overstates what the report says. Its cross-dataset holdout rules (page 33) say the VCC test
+targets were kept out of training in all 4 Nadig & Replogle cell lines, K562 included. The report splits VCC
+into Train, Val and Test subsets, but it does not say the validation targets were kept out of K562 training.
+- Of the 46 held-out genes, 28 are on the VCC Test list (kept out, per the report) and 18 are on the
+  Validation list (not confirmed either way).
+- Of the 20 tested genes, 12 are on the Test list and 8 are on the Validation list.
+- The pass rule is unchanged and still uses all 20 genes. The scorer now also reports the Test-list and
+  Validation-list genes on their own. With 12 and 8 genes, a gap between them is a hint, not proof.

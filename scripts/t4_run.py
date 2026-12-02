@@ -8,7 +8,8 @@ G,D,tg,nt,n,mw,kd,ctrl=build(ctx); have=set(tg[~nt])
 R={k:[r['target_gene'] for r in csv.DictReader(open(f'{ROOT}/data/pert_counts_{k}.csv'))] for k in ('Training','Validation','Test')}
 held=sorted((set(R['Validation'])|set(R['Test']))&have&set(kg)); tr=sorted(set(R['Training'])&have&set(kg))
 random.Random(0).shuffle(held); random.Random(0).shuffle(tr)
-todo=[(g,'held') for g in held[:20]]  # proof of concept, see PLAN.md; print(len(held),'held',len(tr),'train; done',len(done),flush=True)
+# proof of concept: first 20 of the fixed random order, see PLAN.md
+todo=[(g,'held') for g in held[:20]]; print(len(held),'held',len(tr),'train; done',len(done),flush=True)
 gen=Gen()
 for j,(gene,split) in enumerate(todo):
     if gene in done: continue

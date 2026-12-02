@@ -1,7 +1,8 @@
 # CellGemma knockdown check
 
 **A small, independent check of Google's open CellGemma model on gene knockdowns
-that its authors say were kept out of training.**
+from the held-out lists of the Virtual Cell Challenge. Google's report says the Test-list
+genes were kept out of training; it does not say so for the Validation-list genes.**
 
 [CellGemma](https://huggingface.co/google/cellgemma-e4b) (released 2026-12-01) predicts how
 human cells respond to drugs and gene changes. This repo runs the released weights on a
